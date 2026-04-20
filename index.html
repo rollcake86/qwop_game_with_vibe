@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HydroRagdoll - Horizontal Swimming Challenge</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <div class="hud">
+        <div class="stat-box">
+          <div class="stat-label">Distance</div>
+          <div class="stat-value"><span id="dist-val">0.0</span> / 100 m</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">Time</div>
+          <div class="stat-value"><span id="time-val">0.00</span> s</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">Oxygen</div>
+          <div class="progress-container">
+            <div id="oxygen-bar"></div>
+          </div>
+        </div>
+        <div class="stat-box rhythm-box">
+          <div class="stat-label">Next Key</div>
+          <div class="stat-value" style="font-size: 1rem;">
+            Arms: <span id="next-arm-key" class="key">Q</span> 
+            Legs: <span id="next-leg-key" class="key">I</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="controls-hint">
+        <div>Hands (Forward): <span class="key">Q</span><span class="key">W</span> | <span class="key">E</span><span class="key">R</span></div>
+        <div>Feet (Float): <span class="key">I</span><span class="key">O</span> | <span class="key">P</span><span class="key">[</span></div>
+        <div>Breath: <span class="key">T</span> (Inhale) <span class="key">U</span> (Exhale)</div>
+      </div>
+
+      <div id="game-over" class="game-over">
+        <h1>OUT OF OXYGEN!</h1>
+        <p>You reached <span id="final-dist">0.0</span> meters.</p>
+        <button id="restart-btn">Try Again</button>
+      </div>
+
+      <canvas id="game-canvas"></canvas>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

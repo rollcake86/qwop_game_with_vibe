@@ -1,0 +1,32 @@
+export const PHYSICS = {
+  GRAVITY: 0.1,
+  WATER_DENSITY: 0.005,
+  AIR_DENSITY: 0.0001,
+  DRAG_COEFFICIENT: 0.02,
+  BUOYANCY_FACTOR_MAX: 0.008,
+  BUOYANCY_FACTOR_MIN: 0.0005,
+  OXYGEN_CONSUMPTION: 0.05,
+  OXYGEN_MAX: 100,
+  OXYGEN_RECOVERY: 0.3,
+  TORQUE_STRENGTH: 0.08,
+  STAKE_STRENGTH: 0.2,
+  WATER_LEVEL: 400,
+  RACE_GOAL: 100,
+  COMBO_WINDOW: 600, // ms
+};
+
+export const COLORS = {
+  WATER: '#1a3a5f',
+  SKIN: '#f1c40f',
+  TRUNKS: '#e67e22',
+  HEAD: '#f39c12',
+};
+
+export const LIMB_CONFIG = {
+  TORSO: { w: 30, h: 80 },
+  HEAD: { r: 15 },
+  UPPER_ARM: { w: 10, h: 35 },
+  LOWER_ARM: { w: 8, h: 30 },
+  UPPER_LEG: { w: 15, h: 45 },
+  LOWER_LEG: { w: 12, h: 40 },
+};
